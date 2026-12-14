@@ -1,14 +1,30 @@
 [gd_scene format=3 uid="uid://8gmqm1esx0ls"]
 
 [ext_resource type="Texture2D" uid="uid://cgpuv2tx6rvhh" path="res://icon.svg" id="1_hbrp2"]
+[ext_resource type="PackedScene" uid="uid://b4t3ltvyj8p8l" path="res://ScenneC.tscn" id="1_rjhpg"]
+[ext_resource type="Texture2D" uid="uid://8re2pwin1jyr" path="res://icon2.svg" id="3_xr6ts"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qguvu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_hbrp2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xr6ts")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
 
 [node name="MainSceene" type="Node2D" unique_id=109344974]
 
-[node name="Icon 1" type="Sprite2D" parent="." unique_id=1648604099]
-position = Vector2(967, 541.5)
-scale = Vector2(1, 1.4453125)
-texture = ExtResource("1_hbrp2")
+[node name="ScenneC" parent="." unique_id=1158711146 instance=ExtResource("1_rjhpg")]
 
-[node name="Icon 2" type="Sprite2D" parent="." unique_id=315463399]
-position = Vector2(402, 499)
-texture = ExtResource("1_hbrp2")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1390286324]
+position = Vector2(302, 157)
+sprite_frames = SubResource("SpriteFrames_qguvu")
+autoplay = "default"
+frame = 1
+frame_progress = 0.8175568

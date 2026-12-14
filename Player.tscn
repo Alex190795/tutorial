@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://f2t1f8onwwas"]
+
+[ext_resource type="Texture2D" uid="uid://c6mp7qbhtxik4" path="res://joint/Fröhlicher Joint mit Goldkette.png" id="1_kne1u"]
+[ext_resource type="Texture2D" uid="uid://bgs7k0366tl45" path="res://joint/Cooler Joint-Cartoon mit Goldkette.png" id="2_e80uo"]
+[ext_resource type="Texture2D" uid="uid://bk6jglt5a3vfu" path="res://joint/Kiffende Joint-Figur mit Goldkette.png" id="3_cxr5p"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tdg3f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_kne1u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_e80uo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_cxr5p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_e80uo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_kne1u")
+}],
+"loop": 1,
+"name": &"standing",
+"speed": 5.0
+}]
+
+[node name="Player" type="Node2D" unique_id=942549031]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=370909739]
+sprite_frames = SubResource("SpriteFrames_tdg3f")
+animation = &"standing"
+frame = 4
+frame_progress = 0.7018231
