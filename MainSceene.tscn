@@ -2,14 +2,13 @@
 
 [ext_resource type="Texture2D" uid="uid://cgpuv2tx6rvhh" path="res://icon.svg" id="1_hbrp2"]
 
-[node name="Node2D" type="Node2D" unique_id=109344974]
+[node name="MainSceene" type="Node2D" unique_id=109344974]
 
-[node name="Icon" type="Sprite2D" parent="." unique_id=1648604099]
+[node name="Icon 1" type="Sprite2D" parent="." unique_id=1648604099]
 position = Vector2(967, 541.5)
 scale = Vector2(1, 1.4453125)
 texture = ExtResource("1_hbrp2")
 
-[node name="Icon2" type="Sprite2D" parent="." unique_id=1458023832]
-position = Vector2(251, 229)
-scale = Vector2(1.46875, 1.53125)
+[node name="Icon 2" type="Sprite2D" parent="." unique_id=315463399]
+position = Vector2(402, 499)
 texture = ExtResource("1_hbrp2")

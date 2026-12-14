@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b2rtxx4leu6tr"]
+
+[node name="SceeneB" type="Node2D" unique_id=1329237772]
+
+[node name="Node4" type="Node2D" parent="." unique_id=906325049]
+
+[node name="Node5" type="Node2D" parent="." unique_id=221597894]

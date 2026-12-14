@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b4t3ltvyj8p8l"]
+
+[ext_resource type="PackedScene" uid="uid://l06hfjm45co2" path="res://SceeneA.tscn" id="1_pky7g"]
+[ext_resource type="PackedScene" uid="uid://b2rtxx4leu6tr" path="res://SceeneB.tscn" id="2_frsfs"]
+
+[node name="ScenneC" type="Node2D" unique_id=1158711146]
+
+[node name="SceeneA" parent="." unique_id=770689443 instance=ExtResource("1_pky7g")]
+
+[node name="SceeneB" parent="." unique_id=1329237772 instance=ExtResource("2_frsfs")]
